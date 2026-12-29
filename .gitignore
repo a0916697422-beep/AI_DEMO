@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.env.*
+.streamlit/secrets.toml
+supabase_qa/
+supabase_qa_6/
+qa_512.sql
+interior_renovation_qa*.csv
+qa_test.py

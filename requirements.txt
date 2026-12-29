@@ -1,0 +1,5 @@
+streamlit==1.69.0
+fastembed==0.10.0
+numpy==2.6.0
+python-dotenv==1.2.5
+requests==2.34.2
